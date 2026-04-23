@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\coba coba\coba\Hello\Hello\main.cpp(21,15): warning C4305: 'initializing': truncation from 'double' to 'float'
+D:\coba coba\coba\Hello\Hello\main.cpp(37,22): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  Hello.vcxproj -> D:\coba coba\coba\Hello\x64\Debug\Hello.exe
